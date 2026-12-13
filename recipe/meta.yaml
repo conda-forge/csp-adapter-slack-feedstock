@@ -1,13 +1,13 @@
 {% set name = "csp-adapter-slack" %}
-{% set version = "0.4.0" %}
+{% set version = "0.4.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/c/csp-adapter-slack/csp_adapter_slack-{{ version }}.tar.gz
-  sha256: 3301d204a0ecdb8a795851ddfeed012046602a0e2461bc79e21e7e3f0cdfdadb
+  url: https://files.pythonhosted.org/packages/source/c/csp-adapter-slack/csp_adapter_slack-{{ version }}.tar.gz
+  sha256: d7e76240a02e39832e44eb1095292d26124570348ad60e00589d149645f57da9
 
 build:
   number: 0
